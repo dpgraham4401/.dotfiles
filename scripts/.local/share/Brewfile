@@ -25,6 +25,7 @@ brew "direnv"
 brew "gh"
 brew "nvm"
 brew "pnpm"
+cask "nikitabobko/tap/aerospace"
 
 # Container
 brew "docker"
@@ -58,4 +59,6 @@ cask "steam"
 cask "inkscape"
 cask "1password"
 cask "1password-cli"
-cask "raspberry-pi-manager"
+cask "raspberry-pi-imager"
+cask "iina" # mp4 player
+cask "teamviewer" # remote desktop
